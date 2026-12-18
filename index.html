@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#173d32">
+  <meta name="description" content="Border To Door — ভারত থেকে বিশ্বস্ত স্টোরের পণ্য প্রি-বুকিং ও বাংলাদেশে ডেলিভারি।">
+  <title>Border To Door | India to Bangladesh</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="topbar">ভারত থেকে পছন্দের পণ্য — সহজ প্রি-বুকিং, বাংলাদেশে ডেলিভারি</div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Border To Door Home">
+      <span class="brand-mark">B2D</span>
+      <span><strong>বর্ডার টু ডোর</strong><small>ONLINE SHOP</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="মেনু খুলুন">☰</button>
+    <nav id="mainNav">
+      <a href="#home">হোম</a><a href="#categories">ক্যাটাগরি</a><a href="#products">পণ্য</a>
+      <a href="#how">কীভাবে অর্ডার করবেন</a><a href="#about">আমাদের সম্পর্কে</a><a href="#contact">যোগাযোগ</a>
+    </nav>
+    <button class="cart-button" id="openCart">কার্ট <span id="cartCount">0</span></button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <span class="eyebrow">INDIA TO BANGLADESH · PRE-BOOKING</span>
+        <h1>আপনার পছন্দের<br><em>ভারতীয় পণ্য</em><br>এখন হাতের কাছেই।</h1>
+        <p>বিশ্বস্ত ও পরিচিত স্টোর থেকে পণ্য সংগ্রহ করে পৌঁছে দিই আপনার ঠিকানায়। পণ্যের লিংক বা ছবি পাঠিয়েও অর্ডার করতে পারবেন।</p>
+        <div class="hero-actions"><a class="btn btn-primary" href="#products">পণ্য দেখুন <span>↗</span></a><a class="btn btn-light" href="https://wa.me/8801333162597" target="_blank" rel="noopener">WhatsApp-এ কথা বলুন</a></div>
+        <div class="hero-points"><span>✓ প্রি-বুকিং সুবিধা</span><span>✓ অর্ডার আপডেট</span><span>✓ COD সুবিধা</span></div>
+      </div>
+      <div class="hero-art">
+        <div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div>
+        <div class="hero-card card-main"><span class="mini-label">YOUR INDIA PICKS</span><div class="package-art">B2D</div><strong>India to Doorstep</strong><small>Curated shopping, delivered.</small></div>
+        <div class="floating-note note-top">✦ Trusted sourcing</div><div class="floating-note note-bottom"><b>35%</b><span>Advance to confirm</span></div>
+      </div>
+    </section>
+
+    <section class="trust-strip">
+      <div><b>01</b><span>বিশ্বস্ত সোর্সিং</span></div><div><b>02</b><span>অর্ডার কনফার্মেশন</span></div><div><b>03</b><span>বাংলাদেশে ডেলিভারি</span></div><div><b>04</b><span>WhatsApp সাপোর্ট</span></div>
+    </section>
+
+    <section class="section" id="categories">
+      <div class="section-heading"><div><span class="eyebrow">SHOP BY CATEGORY</span><h2>আপনার পছন্দের বিভাগ</h2></div><p>বিভিন্ন ক্যাটাগরির পণ্য এক জায়গায় দেখুন।</p></div>
+      <div class="category-grid">
+        <button class="category-tile active" data-category="সব"><span>✦</span><b>সব পণ্য</b><small>Explore all</small></button>
+        <button class="category-tile" data-category="Beauty & Cosmetics"><span>◈</span><b>Beauty & Cosmetics</b><small>Skincare & beauty</small></button>
+        <button class="category-tile" data-category="Personal Care"><span>❋</span><b>Personal Care</b><small>Daily essentials</small></button>
+        <button class="category-tile" data-category="Perfume"><span>♧</span><b>Perfume</b><small>Fragrance</small></button>
+        <button class="category-tile" data-category="Fashion"><span>◇</span><b>Fashion</b><small>Style & accessories</small></button>
+        <button class="category-tile" data-category="Home & Kitchen"><span>⌂</span><b>Home & Kitchen</b><small>Everyday living</small></button>
+      </div>
+    </section>
+
+    <section class="section products-section" id="products">
+      <div class="section-heading"><div><span class="eyebrow">FEATURED COLLECTION</span><h2>জনপ্রিয় পণ্য</h2></div><div class="product-tools"><input id="searchInput" type="search" placeholder="পণ্য খুঁজুন..." aria-label="পণ্য খুঁজুন"><select id="categoryFilter" aria-label="ক্যাটাগরি বাছাই"><option value="সব">সব ক্যাটাগরি</option><option>Beauty & Cosmetics</option><option>Personal Care</option><option>Perfume</option><option>Fashion</option><option>Home & Kitchen</option></select></div></div>
+      <div class="product-grid" id="productGrid"></div>
+      <p class="demo-note">এগুলো নমুনা পণ্য। ওয়েবসাইট প্রকাশের আগে আপনার আসল পণ্যের ছবি, নাম ও দাম বসাতে হবে।</p>
+    </section>
+
+    <section class="process-section" id="how">
+      <div class="section-heading light-heading"><div><span class="eyebrow">HOW IT WORKS</span><h2>অর্ডার থেকে ডেলিভারি</h2></div><p>সহজ ও পরিষ্কার কয়েকটি ধাপে আপনার অর্ডার সম্পন্ন হবে।</p></div>
+      <div class="steps">
+        <article><span>01</span><h3>পণ্য নির্বাচন</h3><p>ওয়েবসাইট থেকে পছন্দ করুন অথবা পণ্যের লিংক/ছবি পাঠান।</p></article>
+        <article><span>02</span><h3>দাম নিশ্চিত</h3><p>পণ্যের মূল্য, সম্ভাব্য সময় ও ডেলিভারি চার্জ জানিয়ে দেওয়া হবে।</p></article>
+        <article><span>03</span><h3>অগ্রিম পেমেন্ট</h3><p>অর্ডার নিশ্চিত করতে ৩৫% অগ্রিম প্রদান করুন।</p></article>
+        <article><span>04</span><h3>সংগ্রহ ও ডেলিভারি</h3><p>ভারত থেকে সংগ্রহের পর আপডেট দিয়ে বাংলাদেশে পৌঁছে দেওয়া হবে।</p></article>
+      </div>
+      <div class="payment-band"><div><small>PAYMENT POLICY</small><strong>৩৫% অগ্রিম <i>+</i> ৬৫% ক্যাশ অন ডেলিভারি</strong></div><p>সাধারণত ৫–৭ দিন সময় লাগে। ভারতীয় স্টোরের প্রসেসিং বা কাস্টমসের কারণে সময় পরিবর্তিত হতে পারে।</p></div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="about-emblem"><span>B2D</span><small>INDIA → BANGLADESH</small></div>
+      <div><span class="eyebrow">ABOUT BORDER TO DOOR</span><h2>সোর্সিং থেকে আপনার দরজায়</h2><p>Border To Door একটি India-to-Bangladesh pre-booking ও product sourcing service। আপনার পছন্দের পণ্য ভারতীয় বিশ্বস্ত ও পরিচিত অনলাইন/অফলাইন স্টোর থেকে সংগ্রহের ব্যবস্থা করি। অর্ডারের আগে মূল্য ও সম্ভাব্য ডেলিভারি সময় নিশ্চিত করা হয়।</p><p>প্রয়োজনে পণ্য কেনার রসিদ বা সংগ্রহের প্রমাণ সম্পর্কে আমাদের সঙ্গে কথা বলতে পারেন।</p><a class="text-link" href="https://wa.me/8801333162597" target="_blank" rel="noopener">আমাদের সঙ্গে কথা বলুন ↗</a></div>
+    </section>
+
+    <section class="faq-section section" id="faq">
+      <div class="section-heading"><div><span class="eyebrow">NEED TO KNOW</span><h2>সাধারণ কিছু প্রশ্ন</h2></div></div>
+      <div class="faq-list">
+        <details><summary>ডেলিভারি পেতে কত দিন লাগে?</summary><p>সাধারণত ৫–৭ দিনের মধ্যে ডেলিভারি দেওয়া হয়। ভারতীয় ওয়েবসাইটের প্রসেসিং বা পরিবহনে অতিরিক্ত সময় লাগতে পারে।</p></details>
+        <details><summary>কীভাবে অর্ডার কনফার্ম করব?</summary><p>পণ্য ও মূল্য নিশ্চিত হওয়ার পর ৩৫% অগ্রিম দিয়ে অর্ডার কনফার্ম করতে পারবেন। বাকি ৬৫% পণ্য হাতে পেয়ে পরিশোধ করবেন।</p></details>
+        <details><summary>আমি কি ওয়েবসাইটে নেই এমন পণ্য অর্ডার করতে পারব?</summary><p>হ্যাঁ। পণ্যের লিংক বা ছবি WhatsApp-এ পাঠান। সংগ্রহ করা সম্ভব কি না এবং মূল্য জানিয়ে দেওয়া হবে।</p></details>
+        <details><summary>সব পণ্য কি স্টকে থাকে?</summary><p>না। অধিকাংশ পণ্য অর্ডার পাওয়ার পর সংগ্রহ করা হয়। অর্ডারের আগে প্রাপ্যতা ও সময় নিশ্চিত করে নিন।</p></details>
+      </div>
+    </section>
+
+    <section class="contact-cta" id="contact"><div><span class="eyebrow">LET'S GET YOUR PICK</span><h2>পছন্দের পণ্যটি খুঁজে পাচ্ছেন না?</h2><p>লিংক বা ছবি পাঠান। আমরা সংগ্রহের সুযোগ ও মূল্য জানিয়ে দেব।</p></div><a class="btn btn-primary" href="https://wa.me/8801333162597" target="_blank" rel="noopener">WhatsApp: 01333162597 ↗</a></section>
+  </main>
+
+  <footer><div class="footer-main"><a class="brand brand-footer" href="#home"><span class="brand-mark">B2D</span><span><strong>বর্ডার টু ডোর</strong><small>ONLINE SHOP</small></span></a><p>India to Bangladesh · Pre-booking & sourcing service</p><div class="footer-links"><a href="#products">পণ্য</a><a href="#how">অর্ডার প্রক্রিয়া</a><a href="#faq">FAQ</a><a href="https://wa.me/8801333162597">WhatsApp</a></div></div><div class="footer-bottom"><span>© <span id="year"></span> Border To Door. All rights reserved.</span><span>Made for easier cross-border shopping.</span></div></footer>
+
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping cart">
+    <div class="cart-head"><div><span class="eyebrow">YOUR SELECTION</span><h2>আপনার কার্ট</h2></div><button id="closeCart" class="close-button" aria-label="বন্ধ করুন">×</button></div>
+    <div class="cart-items" id="cartItems"><p class="empty-cart">আপনার কার্ট এখনো খালি।</p></div>
+    <div class="cart-bottom"><div class="cart-total"><span>সর্বমোট</span><strong id="cartTotal">৳ 0</strong></div><button class="btn btn-primary checkout-btn" id="checkoutBtn">WhatsApp-এ অর্ডার করুন ↗</button><small>অর্ডার পাঠানোর আগে WhatsApp-এ মূল্য ও প্রাপ্যতা নিশ্চিত করা হবে।</small></div>
+  </aside>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
